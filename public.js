@@ -45,7 +45,7 @@
       (freeLessons.length ? '<h2 style="margin:20px 0 10px;font-size:18px">دروس مجانية للمعاينة</h2><div class="card">' +
         freeLessons.map(l => '<div class="list-row"><span class="avatar">▶</span><span class="grow"><b>' + esc(l.title) + '</b>' +
           '<small>' + (l.duration_minutes ? num(l.duration_minutes) + ' دقيقة' : '') + '</small></span></div>').join('') + '</div>' : '') +
-      '<div class="card" style="margin-top:16px;text-align:center"><h3>طالب عند ' + esc(name.split(' ').slice(-1)[0]) + '؟</h3>' +
+      '<div class="card" style="margin-top:16px;text-align:center"><h3>طالب عند ' + esc(name) + '؟</h3>' +
       '<p class="hint" style="margin:6px 0 12px">ادخل بحسابك تشوف دروسك ودرجاتك.</p><a class="btn btn-primary" href="#/login">دخول</a></div>' +
       '</main><div class="footer-note">منهاج — منصة المدرسين</div>';
   };
